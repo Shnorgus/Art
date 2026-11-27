@@ -19,3 +19,5 @@ I wanted to make a website — I couldn't, so I'm doing it here.
 ---
 
 To leave a review, click [HERE!](https://tally.so/r/NqlALN)
+
+Contact me!: **shnorgus@tutamail.com**
