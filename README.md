@@ -18,6 +18,6 @@ P.S.  I know it's messy
 
 ---
 
-To leave a review, click [HERE!](https://tally.so/r/NqlALN)
+To leave a review, click [HERE! ⭐](https://tally.so/r/NqlALN)
 
 Contact me!: **Shnorgus@tutamail.com**
